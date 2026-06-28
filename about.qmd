@@ -1,0 +1,5 @@
+---
+title: "About"
+---
+
+On the linearization of bilinear mortality models - GLS
